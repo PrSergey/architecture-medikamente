@@ -1,0 +1,214 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36" version="29.2.7">
+  <diagram name="C4 Context - Target Architecture" id="c4-context-target">
+    <mxGraphModel dx="564330" dy="413255" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system-boundary" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;fontSize=16;fontStyle=1" value="" vertex="1">
+          <mxGeometry height="800" width="800" x="-546670" y="-408020" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-portal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;fontSize=12" value="Портал для пациентов&#xa;[Web Application]" vertex="1">
+          <mxGeometry height="100" width="200" x="-546650" y="-407800" as="geometry" />
+        </mxCell>
+        <mxCell id="reception-portal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;fontSize=12" value="Портал для ресепшена&#xa;[Web Application]" vertex="1">
+          <mxGeometry height="100" width="200" x="-546360" y="-407940" as="geometry" />
+        </mxCell>
+        <mxCell id="mobile-app" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;fontSize=12" value="Мобильное приложение&#xa;[Mobile Application]" vertex="1">
+          <mxGeometry height="100" width="200" x="-546110" y="-407940" as="geometry" />
+        </mxCell>
+        <mxCell id="crm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;fontSize=12" value="CRM система&#xa;[Application]" vertex="1">
+          <mxGeometry height="100" width="200" x="-546585" y="-407930" as="geometry" />
+        </mxCell>
+        <mxCell id="payment-gateway" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;fontSize=12" value="Платёжный шлюз&#xa;[Application]" vertex="1">
+          <mxGeometry height="100" width="200" x="-546110" y="-407660" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-integration" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;fontSize=12" value="Интеграция с лабораторией&#xa;[Integration]" vertex="1">
+          <mxGeometry height="100" width="200" x="-546110" y="-407790" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-control" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6B6B;fontColor=#ffffff;strokeColor=#CC5555;fontSize=12;fontStyle=1" value="Privacy Control Layer&#xa;[Privacy Management]" vertex="1">
+          <mxGeometry height="80" width="250" x="-546610" y="-407640" as="geometry" />
+        </mxCell>
+        <mxCell id="data-classification" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6B6B;fontColor=#ffffff;strokeColor=#CC5555;fontSize=11" value="Data Classification Service&#xa;[Privacy Service]" vertex="1">
+          <mxGeometry height="70" width="180" x="-546610" y="-407540" as="geometry" />
+        </mxCell>
+        <mxCell id="access-control" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6B6B;fontColor=#ffffff;strokeColor=#CC5555;fontSize=11" value="Access Control Service&#xa;[Privacy Service]" vertex="1">
+          <mxGeometry height="70" width="180" x="-546410" y="-407540" as="geometry" />
+        </mxCell>
+        <mxCell id="consent-mgmt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6B6B;fontColor=#ffffff;strokeColor=#CC5555;fontSize=11" value="Consent Management Service&#xa;[Privacy Service]" vertex="1">
+          <mxGeometry height="70" width="180" x="-546210" y="-407540" as="geometry" />
+        </mxCell>
+        <mxCell id="data-minimization" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6B6B;fontColor=#ffffff;strokeColor=#CC5555;fontSize=11" value="Data Minimization Service&#xa;[Privacy Service]" vertex="1">
+          <mxGeometry height="70" width="180" x="-546610" y="-407450" as="geometry" />
+        </mxCell>
+        <mxCell id="lifecycle-mgmt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6B6B;fontColor=#ffffff;strokeColor=#CC5555;fontSize=11" value="Lifecycle Management Service&#xa;[Privacy Service]" vertex="1">
+          <mxGeometry height="70" width="180" x="-546410" y="-407450" as="geometry" />
+        </mxCell>
+        <mxCell id="transparency-audit" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6B6B;fontColor=#ffffff;strokeColor=#CC5555;fontSize=11" value="Transparency &amp; Audit Service&#xa;[Privacy Service]" vertex="1">
+          <mxGeometry height="70" width="180" x="-546210" y="-407450" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-analytics" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4ECDC4;fontColor=#ffffff;strokeColor=#3BA99F;fontSize=12;fontStyle=1" value="Privacy Analytics Gateway&#xa;[Analytics]" vertex="1">
+          <mxGeometry height="80" width="250" x="-546610" y="-407340" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics-engine" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4ECDC4;fontColor=#ffffff;strokeColor=#3BA99F;fontSize=11" value="Privacy-Preserving Analytics Engine&#xa;[Analytics]" vertex="1">
+          <mxGeometry height="80" width="200" x="-546340" y="-407340" as="geometry" />
+        </mxCell>
+        <mxCell id="data-lake" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4ECDC4;fontColor=#ffffff;strokeColor=#3BA99F;fontSize=11" value="Anonymized Data Lake&#xa;[Data Storage]" vertex="1">
+          <mxGeometry height="80" width="200" x="-546110" y="-407340" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;fontSize=12" value="Пациент&#xa;[Person]" vertex="1">
+          <mxGeometry height="120" width="80" x="-546870" y="-407750" as="geometry" />
+        </mxCell>
+        <mxCell id="reception-staff" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;fontSize=12" value="Сотрудник ресепшена&#xa;[Person]" vertex="1">
+          <mxGeometry height="120" width="80" x="-546340" y="-408180" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;fontSize=12" value="&lt;span style=&quot;background-color: rgb(0, 0, 0);&quot;&gt;Медицинский специалист&lt;br&gt;[Person]&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="80" x="-546860" y="-407920" as="geometry" />
+        </mxCell>
+        <mxCell id="analyst" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;fontSize=12" value="Бизнес-аналитик&#xa;[Person]" vertex="1">
+          <mxGeometry height="120" width="80" x="-546860" y="-407340" as="geometry" />
+        </mxCell>
+        <mxCell id="laboratory" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;fontSize=12" value="Лаборатория анализов&#xa;[External System]" vertex="1">
+          <mxGeometry height="100" width="200" x="-545730" y="-407790" as="geometry" />
+        </mxCell>
+        <mxCell id="payment-provider" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;fontSize=12" value="Платёжный провайдер&#xa;[External System]" vertex="1">
+          <mxGeometry height="100" width="200" x="-545740" y="-407660" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-patient-portal" edge="1" parent="1" source="patient" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="patient-portal" value="Запись к врачу, просмотр данных">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-patient-mobile" edge="1" parent="1" source="patient" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mobile-app" value="Мобильное приложение">
+          <mxGeometry x="200" y="200" as="sourcePoint" />
+          <mxGeometry x="950" y="300" as="targetPoint" />
+        </mxCell>
+        <mxCell id="rel-reception-portal" edge="1" parent="1" source="reception-staff" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" target="reception-portal" value="Управление записями">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-doctor-crm" edge="1" parent="1" source="doctor" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="crm" value="Работа с пациентами">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-analyst-analytics" edge="1" parent="1" source="analyst" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="privacy-analytics" value="Аналитические запросы">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-lab-integration" edge="1" parent="1" source="lab-integration" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="laboratory" value="API, результаты анализов">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-545910" y="-407740" as="sourcePoint" />
+            <mxPoint x="-545750" y="-407740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-payment-gateway" edge="1" parent="1" source="payment-gateway" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="payment-provider" value="Обработка платежей">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-portal-privacy" edge="1" parent="1" source="patient-portal" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=2;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="privacy-control" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-crm-privacy" edge="1" parent="1" source="crm" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=2;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="privacy-control" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-payment-privacy" edge="1" parent="1" source="payment-gateway" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=2;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.01;entryY=0.411;entryDx=0;entryDy=0;entryPerimeter=0;" target="privacy-control" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-privacy-classification" edge="1" parent="1" source="privacy-control" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=1;dashed=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.379;exitY=0.976;exitDx=0;exitDy=0;exitPerimeter=0;" target="data-classification" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-privacy-access" edge="1" parent="1" source="privacy-control" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=1;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="access-control" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-analytics-engine" edge="1" parent="1" source="privacy-analytics" style="endArrow=blockThin;html=1;strokeColor=#4ECDC4;strokeWidth=2;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="analytics-engine" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-engine-lake" edge="1" parent="1" source="analytics-engine" style="endArrow=blockThin;html=1;strokeColor=#4ECDC4;strokeWidth=2;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="data-lake" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-reception-privacy" edge="1" parent="1" source="reception-portal" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=2;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="privacy-control" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-mobile-privacy" edge="1" parent="1" source="mobile-app" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=2;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="privacy-control" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-lab-privacy" edge="1" parent="1" source="lab-integration" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=2;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="privacy-control" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-privacy-transparency" edge="1" parent="1" source="privacy-control" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=1;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="transparency-audit" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-545910" y="-407560" />
+              <mxPoint x="-545910" y="-407415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-portal-crm" edge="1" parent="1" source="patient-portal" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="crm" value="Данные пациентов">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-546600" y="-407855" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-reception-crm" edge="1" parent="1" source="reception-portal" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="crm" value="Управление записями">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-crm-payment" edge="1" parent="1" source="crm" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="payment-gateway" value="Инициация платежа">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-546435" y="-407670" />
+              <mxPoint x="-546060" y="-407670" />
+            </Array>
+            <mxPoint x="-546070" y="-407670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-crm-lab" edge="1" parent="1" source="crm" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=0.87;exitY=0.97;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="lab-integration" value="Запрос анализов">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-546410" y="-407740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-mobile-crm" edge="1" parent="1" source="mobile-app" style="endArrow=blockThin;html=1;fontSize=10;strokeColor=#828282;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="crm" value="Данные пациента">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-546060" y="-407950" />
+              <mxPoint x="-546435" y="-407950" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-analytics-minimization" edge="1" parent="1" source="privacy-analytics" style="endArrow=blockThin;html=1;strokeColor=#4ECDC4;strokeWidth=1;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="data-minimization" value="Обезличивание">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-analytics-classification" edge="1" parent="1" style="endArrow=blockThin;html=1;strokeColor=#4ECDC4;strokeWidth=1;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Классификация">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-546650" y="-407410" />
+            </Array>
+            <mxPoint x="-546610" y="-407300" as="sourcePoint" />
+            <mxPoint x="-546620" y="-407502" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-analytics-access" edge="1" parent="1" source="privacy-analytics" style="endArrow=blockThin;html=1;strokeColor=#4ECDC4;strokeWidth=1;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="access-control" value="Проверка прав">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-classification-minimization" edge="1" parent="1" source="data-classification" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=1;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="data-minimization" value="Теги для минимизации">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-classification-lifecycle" edge="1" parent="1" source="data-classification" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=1;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lifecycle-mgmt" value="Теги для ЖЦ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-access-transparency" edge="1" parent="1" source="access-control" style="endArrow=blockThin;html=1;strokeColor=#FF6B6B;strokeWidth=1;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="transparency-audit" value="">
+          <mxGeometry relative="1" x="0.0066" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1" value="Легенда" vertex="1">
+          <mxGeometry height="30" width="100" x="-547010" y="-408140" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-privacy" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6B6B;fontColor=#ffffff;strokeColor=#CC5555;fontSize=10" value="Компоненты Privacy By Design" vertex="1">
+          <mxGeometry height="30" width="200" x="-547010" y="-408100" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-analytics" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4ECDC4;fontColor=#ffffff;strokeColor=#3BA99F;fontSize=10" value="Аналитический слой" vertex="1">
+          <mxGeometry height="30" width="200" x="-547010" y="-408060" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-app" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;fontSize=10" value="Прикладные сервисы" vertex="1">
+          <mxGeometry height="30" width="200" x="-547010" y="-408020" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
